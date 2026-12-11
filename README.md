@@ -29,7 +29,7 @@ Texture pack for **Monster Hunter Generations Ultimate** (Switch, version **1.4.
 | **A. Full pack** (recommended) | `MHGU-Texturas-Aprimoradas-parte01-de-10.zip` … `parte10-de-10.zip` (10 files) + `SHA256SUMS.txt` | Everything below | ~17 GB |
 | **B. Maps & villages** (*Mapas-Vilas*) | `MHGU-Texturas-Mapas-Vilas-parte01-de-07.zip` … `parte07-de-07.zip` (7 files) + `MHGU-Texturas-Mapas-Vilas-SHA256SUMS.txt` | All hunting maps, villages and NPCs | ~12.8 GB |
 | **C. Monsters** (*Monstros*) | `MHGU-Texturas-Monstros-parte01-de-01.zip` (1 file) + `MHGU-Texturas-Monstros-SHA256SUMS.txt` | Large monsters (and their variants) | ~1.7 GB |
-| **D. Equipment** (*Equipamentos*) | `MHGU-Texturas-Equipamentos-parte01-de-02.zip` and `parte02-de-02.zip` (2 files) + `MHGU-Texturas-Equipamentos-SHA256SUMS.txt` | Weapons, armor, Palicoes, the Astrea hunter and hunter attack effects | ~2.7 GB |
+| **D. Equipment** (*Equipamentos*) | `MHGU-Texturas-Equipamentos-parte01-de-02.zip` and `parte02-de-02.zip` (2 files) + `MHGU-Texturas-Equipamentos-SHA256SUMS.txt` | Weapons, armor, Palicoes and hunter attack effects | ~2.7 GB |
 
 - **A = B + C + D.** Take the full pack, **or** any mix of B, C and D. Don't take A together with B/C/D (it works, but it's the same files twice).
 - *parte01-de-07* means "part 1 of 7". Each option's parts are pieces of one folder: extract **all parts of that option into the same folder**.
