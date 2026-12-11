@@ -3,6 +3,13 @@
 Texture pack for **Monster Hunter Generations Ultimate** (Switch, version **1.4.0**), made for playing on an emulator
 (tested on **Eden**). Sharper maps, monsters, villages, equipment and NPCs, with the game's original colors preserved.
 
+> **⚠️ Photosensitivity warning:** emulators can occasionally show graphical glitches, including rapid flashing of
+> bright colors. If you have photosensitive epilepsy or are sensitive to flashing lights, play with care. If the screen
+> starts flashing, look away and close the emulator; restarting it usually clears the glitch.
+>
+> **No warranty:** this pack is free and provided "as is", without warranty of any kind. You install and use it at your
+> own risk. The author is not liable for any damage or harm arising from its use.
+
 ## What changes
 
 - **Maps:** ground, walls and rocks upscaled; **plants and foliage redrawn with AI** with clean leaf cutouts (foliage the AI made
