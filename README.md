@@ -22,27 +22,29 @@ Texture pack for **Monster Hunter Generations Ultimate** (Switch, version **1.4.
   but were not tested.
 - About 18 GB of free space.
 
-## Full pack or separate packs
+## Pick ONE option (file names are in Portuguese, here is what they mean)
 
-Get the **full pack**, or only the parts of the game you want. The separate packs together are exactly the full pack, so you
-can install one, two or all three, and they never conflict.
+| Option | Download **all** of these files | What it covers | Size |
+|---|---|---|---|
+| **A. Full pack** (recommended) | `MHGU-Texturas-Aprimoradas-parte01-de-10.zip` … `parte10-de-10.zip` (10 files) + `SHA256SUMS.txt` | Everything below | ~17 GB |
+| **B. Maps & villages** (*Mapas-Vilas*) | `MHGU-Texturas-Mapas-Vilas-parte01-de-07.zip` … `parte07-de-07.zip` (7 files) + `MHGU-Texturas-Mapas-Vilas-SHA256SUMS.txt` | All hunting maps, villages and NPCs | ~12.8 GB |
+| **C. Monsters** (*Monstros*) | `MHGU-Texturas-Monstros-parte01-de-01.zip` (1 file) + `MHGU-Texturas-Monstros-SHA256SUMS.txt` | Large monsters (and their variants) | ~1.7 GB |
+| **D. Equipment** (*Equipamentos*) | `MHGU-Texturas-Equipamentos-parte01-de-02.zip` and `parte02-de-02.zip` (2 files) + `MHGU-Texturas-Equipamentos-SHA256SUMS.txt` | Weapons, armor, Palicoes, the Astrea hunter and hunter attack effects | ~2.7 GB |
 
-| Pack | Files to download | Size |
-|---|---|---|
-| **Full** (everything below) | `MHGU-Texturas-Aprimoradas-parte01..10` | ~17 GB |
-| Maps, villages and NPCs | `MHGU-Texturas-Mapas-Vilas-parte01..07` | ~12.8 GB |
-| Monsters | `MHGU-Texturas-Monstros-parte01-de-01` | ~1.7 GB |
-| Palicoes, weapons and armor (plus Astrea and hunter effects) | `MHGU-Texturas-Equipamentos-parte01..02` | ~2.7 GB |
+- **A = B + C + D.** Take the full pack, **or** any mix of B, C and D. Don't take A together with B/C/D (it works, but it's the same files twice).
+- *parte01-de-07* means "part 1 of 7". Each option's parts are pieces of one folder: extract **all parts of that option into the same folder**.
+- `ReShade-Bherna-opcional.zip` is optional: four original ReShade looks (ReShade itself not included).
+- `SHA256SUMS` files are only for checking the downloads; you don't need to install them.
 
-## How to install
+## Install
 
-1. Download **all** the parts of the pack you chose from the Releases page.
-2. (Optional) Verify the files against the matching `SHA256SUMS` file.
-3. Extract **all the parts of that pack into the same folder**. Each part is a piece of the same folder tree; at the end there
-   is a single folder (for example `Texturas - Aprimoradas` or `Texturas - Aprimoradas (Monstros)`) with `romfs` inside.
-4. In the emulator, right-click the game → **Open Mod Data Location** and put that folder there
-   (`...\load\0100770008DD8000\<folder>\romfs\...`).
-5. Make sure the mod is enabled in the game's properties (add-ons/mods tab) and start the game.
+1. Extract all parts of your option into one folder. You get one folder per option:
+   - A → `Texturas - Aprimoradas`
+   - B → `Texturas - Aprimoradas (Mapas e Vilas)`
+   - C → `Texturas - Aprimoradas (Monstros)`
+   - D → `Texturas - Aprimoradas (Equipamentos)`
+2. In Eden: right-click the game → **Open Mod Data Location**, and put that folder (or folders) there.
+3. Make sure it's ticked in the game's **Add-Ons** list and start the game.
 
 **With other mods:** when two mods replace the same file, the one whose folder name comes **first alphabetically** wins.
 A weapon/armor mod that should take priority over these textures needs a folder name that sorts before "Texturas - Aprimoradas".
